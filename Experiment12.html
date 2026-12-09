@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile</title>
+<style>
+body { font-family: Arial; color: navy; }
+.box { border: 1px solid gray; padding: 10px; margin: 10px; }
+#name { color: red; }
+input[type="text"] { background: lightyellow; }
+.box p { font-style: italic; }
+p.special { background: lightgreen; }
+h2, h3 { text-decoration: underline; }
+p { color: green; }
+.blue { color: blue; }
+#red { color: red; }
+</style>
+</head>
+<body>
+<h2 id="name">Saanvi Tiwari</h2>
+<div class="box">
+<p>Branch: Computer Science</p>
+<p class="special">Roll No: 2610991047</p>
+<p>Name: <input type="text" value="Saanvi"></p>
+</div>
+<h3>Specificity</h3>
+<p>Element selector: green</p>
+<p class="blue">Class selector: blue</p>
+<p class="blue" id="red">ID selector: red (wins)</p>
+<h3>Inheritance</h3>
+<div>This text inherits the navy color from body.</div>
+</body>
+</html>
