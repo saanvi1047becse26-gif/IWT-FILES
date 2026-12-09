@@ -1,0 +1,41 @@
+.external-text {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+<!DOCTYPE html>
+<html>
+<head>
+<title>Types of CSS</title>
+
+<!-- Internal CSS -->
+<style>
+.internal-text {
+color: blue;
+font-style: italic;
+font-size: 18px;
+}
+</style>
+
+<!-- External CSS link -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Types of CSS Implementation</h2>
+
+<!-- Inline CSS -->
+<p style="color: red; text-decoration: underline; font-size: 18px;">
+This is styled using Inline CSS (Red).
+</p>
+
+<!-- Internal CSS -->
+<p class="internal-text">
+This is styled using Internal CSS (Blue).
+</p>
+
+<!-- External CSS -->
+<p class="external-text">
+This is styled using External CSS (Green).
+</p>
+</body>
+</html>
