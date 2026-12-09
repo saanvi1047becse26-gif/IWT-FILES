@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+    <h2>Validated Form</h2>
+    <form action="#">
+        Name (Min 3 chars): <input type="text" name="name" minlength="3" required><br><br>
+        Email: <input type="email" e="email" required><br><br>
+        Mobile: <input type="tel" name="mobile" pattern="[0-9]{10}" required><br><br>
+        Age (18-25): <input type="number" name="age" min="18" max="25"><br><br>
+        
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
