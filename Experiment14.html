@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News Portal</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial; margin: 0; background: #eee; }
+header { background: #b00020; color: white; text-align: center; padding: 1rem; }
+.banner { height: 25vh; background: #333; color: white; text-align: center; padding-top: 8vh; }
+.news { width: 90%; margin: 20px auto; }
+.story { background: white; padding: 15px; margin-bottom: 15px; }
+@media (min-width: 600px) {
+.news { display: flex; flex-wrap: wrap; gap: 15px; }
+.story { width: 45%; }
+}
+@media (min-width: 992px) {
+.story { width: 30%; }
+.banner { height: 40vh; padding-top: 14vh; }
+}
+</style>
+</head>
+<body>
+<header><h1>Daily News</h1></header>
+<div class="banner"><h2>Top Story of the Day</h2></div>
+<div class="news">
+<div class="story"><h3>City News</h3><p>New metro line opens.</p></div>
+<div class="story"><h3>World News</h3><p>Leaders meet on climate.</p></div>
+<div class="story"><h3>Sports</h3><p>Home team wins final.</p></div>
+<div class="story"><h3>Technology</h3><p>Students build weather station.</p></div>
+<div class="story"><h3>Education</h3><p>Exam dates announced.</p></div>
+<div class="story"><h3>Weather</h3><p>Light rain expected.</p></div>
+</div>
+</body>
+</html>
