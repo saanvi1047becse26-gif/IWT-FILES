@@ -1,0 +1,14 @@
+Procedure:
+Step 1: Create a free GitHub account and sign in at github.com.
+Step 2: Click New repository, enter the name iwt-website, select Public and click Create repository.
+Step 3: Keep the tested and optimized website files (index.html, style.min.css and the img folder from Experiment 19) together in one folder named iwt-website.
+Step 4: Upload the files with the Git commands given below (or use Add file > Upload files in the repository page).
+Step 5: Open the repository Settings > Pages. Under Source select Deploy from a branch, choose branch main and folder / (root), then click Save.
+Step 6: After one to two minutes the website is live at https://<your-username>.github.io/iwt-website/
+Commands:
+git init
+git add .
+git commit -m "Deploy optimized TechFest website"
+git branch -M main
+git remote add origin https://github.com/<your-username>/iwt-website.git
+git push -u origin main
