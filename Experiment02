@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Profile</title>
+</head>
+<body>
+    <!-- This is a comment -->
+    <h1>My Profile</h1>
+    <h2>About Me</h2>
+    <p>Hello! My name is <b> Saanvi Tiwari</b>. I am a <i>1st Year B.E. CSE</i> student at Chitkara University.</p>
+    <p>I love coding and web development.</p>
+    <h3>Contact Me</h3>
+    <a href="https://www.chitkara.edu.in">Visit Chitkara Website</a>
+</body>
+</html>
